@@ -11,4 +11,4 @@ Link:
 https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/blob/main/collaborating-conventions.md
 
 ## 29 november
-Vandaag hadden we een kampvuur sessie om elkaar duidelijk te maken wie wat laat zien aan de opdrachtgever in de Sprint review. Iedereen vertelde waar die mee bezig was en bespraken we hoe we dit het beste konden presenteren. We kozen ervoor om ons live website op een groot scherm te laten tonen en om de beurt onze werk laat zien.
+Vandaag hadden we een kampvuur sessie om elkaar duidelijk te maken wie wat laat zien aan de opdrachtgever in de Sprint review. Iedereen vertelde waar die mee bezig was en bespraken we hoe we dit het beste konden presenteren. We kozen ervoor om ons live website op een groot scherm te laten tonen en om de beurt onze werk te laten zien.
