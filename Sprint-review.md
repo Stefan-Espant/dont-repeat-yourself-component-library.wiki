@@ -19,12 +19,12 @@ Verder hadden we de feedback aangehoord
 * Zoeken/ filteren op sdg
 * SDG filteren op alles
 
-## Vertek bij Hallo Strandeiland
+## Vertrek bij Hallo Strandeiland
 > donderdag 30 november 2023
 
 Omdat ik de samenwerking moeizaam vond besloot ik een nette mail op te stellen om de opdrachtgever van mijn vertrek te informeren.
 
-<img width="794" alt="Schermafbeelding 2023-11-30 om 19 18 05" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/35e9bc4f-77d3-4339-a10f-eb4f2194ff37">
+<img width="810" alt="Schermafbeelding 2023-12-01 om 08 58 53" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/5e47f5d0-8486-41c4-9cd0-5cf78705b33c">
 
 
 
