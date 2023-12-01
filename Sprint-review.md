@@ -5,7 +5,7 @@
 Voor de review had ik gefocust op mijn component. Ik vertelde dat ik dit van atoom af aan had gebouwd. Daar vertelde Michel dat die positief was van de vormgeving. Ook liet ik de functies zien van onder anderen de zoekbalk. Die verstuurde de input wanneer ik op de knop zoeken drukte. Tot slot liet ik ook de twee knoppen zien van de weergave hoe die de wensen vertoond. Die liet ik op raster en op lijstweergave zien.
 
 ## Feedback van de opdrachtgever
-> donderdag 30 november 2023
+> donderdag 30 november 2023 · Gezamelijk
 
 Verder hadden we de feedback aangehoord en noteert voor de volgende sprint.
 
