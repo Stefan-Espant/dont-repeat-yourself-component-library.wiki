@@ -5,7 +5,7 @@ Link:
 https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/blob/main/code-conventions.md
 
 ## 27 november
-Vandaag gingen we een Collaborating conventies met elkaar afspreken. Hierin bespraken bijvoorbeeld om een wekelijks stand up te doen op de maandag en dat iedereen zijn eigen wiki moet documenteren met daarbij de beschrijving of het individueel of gezamenlijk is gemaakt.
+Vandaag gingen we een Collaborating conventies met elkaar afspreken. Naast het vertellen aan elkaar waar iedereen mee bezig was bespraken we ookom een wekelijks stand up te doen op de maandag en dat iedereen zijn eigen wiki moet documenteren met daarbij de beschrijving of het individueel of gezamenlijk is gemaakt.
 
 Link:
 https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/blob/main/collaborating-conventions.md
