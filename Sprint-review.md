@@ -20,7 +20,7 @@ Verder hadden we de feedback aangehoord en noteert voor de volgende sprint.
 * SDG filteren op alles
 
 ## Vertrek bij Hallo Strandeiland
-> donderdag 30 november 2023
+> vrijdag 1 december 2023
 
 Omdat ik de samenwerking moeizaam vond besloot ik een nette mail op te stellen om de opdrachtgever van mijn vertrek te informeren.
 
