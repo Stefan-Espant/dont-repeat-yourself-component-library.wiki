@@ -27,5 +27,10 @@ Omdat ik de samenwerking moeizaam vond besloot ik een nette mail op te stellen o
 <img width="810" alt="Schermafbeelding 2023-12-01 om 08 58 53" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/5e47f5d0-8486-41c4-9cd0-5cf78705b33c">
 
 Ook informeerde ik mijn team over mijn vertrek en gaf ik het eigenaarschap van de Discord server over aan een ander.
+Ik heb met David afgesproken dat hij het server eigenaarschap overnam van mij.
+
+<img width="1440" alt="Schermafbeelding 2023-12-01 om 09 51 30" src="https://github.com/Stefan-Espant/dont-repeat-yourself-component-library/assets/89298385/e3408643-7632-413e-81fe-12d0fac9b81a">
+
+
 
 
